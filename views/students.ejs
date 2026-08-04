@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students</title>
+</head>
+<body>
+    <h1>Students</h1>
+    <% students.forEach(function(student){ %>
+    <a href="/students/<%= student.id %>">
+        <h3><%= student.name %></h3>
+    </a>
+    <p>Age: <%= student.age %></p>
+    <p>Course: <%= student.course %></p>
+    <% }) %>
+</body>
+</html>
